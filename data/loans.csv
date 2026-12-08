@@ -1,0 +1,16 @@
+loan_id,customer_id,loan_amount,loan_status,loan_type
+L001,C001,500000,Approved,Home Loan
+L002,C002,200000,Pending,Personal Loan
+L003,C003,1200000,Approved,Business Loan
+L004,C004,300000,Rejected,Home Loan
+L005,C005,700000,Approved,Home Loan
+L006,C006,150000,Pending,Personal Loan
+L007,C007,900000,Approved,Business Loan
+L008,C008,250000,Rejected,Vehicle Loan
+L009,C009,400000,Approved,Home Loan
+L010,C010,100000,Pending,Personal Loan
+L011,C011,850000,Approved,Business Loan
+L012,C012,180000,Pending,Vehicle Loan
+L013,C013,950000,Approved,Home Loan
+L014,C014,120000,Rejected,Personal Loan
+L015,C015,1500000,Approved,Business Loan

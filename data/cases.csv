@@ -1,0 +1,16 @@
+case_id,customer_id,priority,status
+CS001,C001,High,Open
+CS002,C002,Medium,Closed
+CS003,C003,Low,Closed
+CS004,C004,High,Open
+CS005,C005,Medium,Closed
+CS006,C006,Low,Open
+CS007,C007,High,Open
+CS008,C008,Medium,Closed
+CS009,C009,High,Closed
+CS010,C010,Low,Open
+CS011,C011,Medium,Closed
+CS012,C012,Low,Open
+CS013,C013,High,Closed
+CS014,C014,Medium,Open
+CS015,C015,High,Closed
