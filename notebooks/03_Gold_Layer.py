@@ -3,6 +3,7 @@
 
 
 from pyspark.sql import functions as F
+from pyspark.sql.window import Window
 print("Gold Layer")
 customers_df = spark.table(
     "labuser18978785_1796827068.default.customers"
@@ -29,12 +30,21 @@ customer360_df = (
 
 customer360_df.show()
 
-high_value_df = (
-    customer360_df
-    .orderBy(F.col("balance").desc())
+
+
+window_spec = Window.orderBy(
+    F.col("balance").cast("double").desc()
 )
 
-high_value_df.show()
+high_value_ranked_df = (
+    customer360_df
+    .withColumn(
+        "customer_rank",
+        F.row_number().over(window_spec)
+    )
+)
+
+high_value_ranked_df.show()
 
 loan_status_df = (
     loans_df
