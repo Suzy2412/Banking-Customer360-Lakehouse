@@ -7,19 +7,19 @@ from pyspark.sql import functions as F
 print("Silver Layer")
 
 customers_df = spark.table(
-    "labuser18978785_1796741115.default.customers"
+    "labuser18978785_1796827068.default.customers"
 )
 
 accounts_df = spark.table(
-    "labuser18978785_1796741115.default.accounts"
+    "labuser18978785_1796827068.default.accounts"
 )
 
 loans_df = spark.table(
-    "labuser18978785_1796741115.default.loans"
+    "labuser18978785_1796827068.default.loans"
 )
 
 cases_df = spark.table(
-    "labuser18978785_1796741115.default.cases"
+    "labuser18978785_1796827068.default.cases"
 )
 
 customers_clean_df = (

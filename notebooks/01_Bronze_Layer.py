@@ -5,13 +5,13 @@ from pyspark.sql import functions as F
 
 print("Bronze Layer")
 
-customers_df = spark.table("labuser18978785_1796741115.default.customers")
+customers_df = spark.table("labuser18978785_1796827068.default.customers")
 
-accounts_df = spark.table("labuser18978785_1796741115.default.accounts")
+accounts_df = spark.table("labuser18978785_1796827068.default.accounts")
 
-loans_df = spark.table("labuser18978785_1796741115.default.loans")
+loans_df = spark.table("labuser18978785_1796827068.default.loans")
 
-cases_df = spark.table("labuser18978785_1796741115.default.cases")
+cases_df = spark.table("labuser18978785_1796827068.default.cases")
 
 
 
