@@ -53,12 +53,22 @@ loan_status_df = (
 )
 
 loan_status_df.show()
+loan_amount_df = (
+    loans_df
+    .groupBy("loan_type")
+    .agg(
+        F.sum("loan_amount").alias("total_loan_amount")
+    )
+)
+
+loan_amount_df.show()
 
 
 case_status_df = (
     cases_df
     .groupBy("status")
     .count()
+    .orderBy("count", ascending=False)
 )
 
 case_status_df.show()
